@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sharknits mascot tests, 2 Dec</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #f4efe4; color: #2b211c; font: 17px/1.5 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 21px; margin: 40px 0 6px; }
+  p { margin: 6px 0 14px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+  figure { margin: 0; background: #fff; border: 1px solid #d9cfbd; border-radius: 12px; overflow: hidden; }
+  video { display: block; width: 100%; aspect-ratio: 9 / 16; background: #000; }
+  figcaption { padding: 10px 12px 12px; font-size: 15px; }
+  figcaption b { display: block; font-size: 16px; }
+  .one { max-width: 330px; }
+  .clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .clip { background: #fff; border: 1px solid #d9cfbd; border-radius: 12px; padding: 10px 12px; font-size: 15px; }
+  audio { width: 100%; margin-top: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mascot tests</h1>
+  <p>Finn the shark and Rush the raccoon. Two new skits. Nothing here is posted.</p>
+
+  <h2>1. Song skit: Fashion is easy, right?</h2>
+  <p>34 seconds. Rush asks, Finn answers in French fashion words, then sings the whole order.</p>
+  <div class="row"><figure class="one">
+    <video controls playsinline preload="metadata" poster="poster-song.jpg" src="song-fashion-is-easy.mp4"></video>
+    <figcaption><b>Fashion is easy, right?</b>Finn: French accent. Rush: New York accent.</figcaption>
+  </figure></div>
+
+  <h2>2. Voice bit: So cold</h2>
+  <p>8 seconds. One slow line, then a quiet beat. The same line in three voices. Pick the one that sounds right for Finn.</p>
+  <div class="row">
+    <figure>
+      <video controls playsinline preload="metadata" poster="poster-cold.jpg" src="so-cold-romanian-woman.mp4"></video>
+      <figcaption><b>A. Romanian accent, woman</b>Closest to the voice in the clip you sent.</figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="poster-cold.jpg" src="so-cold-russian-woman.mp4"></video>
+      <figcaption><b>B. Russian accent, woman</b></figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="poster-cold.jpg" src="so-cold-eastern-european-man.mp4"></video>
+      <figcaption><b>C. Eastern European accent, man</b></figcaption>
+    </figure>
+    <figure>
+      <video controls playsinline preload="metadata" poster="poster-cold-v1.jpg" src="so-cold-french-man-with-answer.mp4"></video>
+      <figcaption><b>D. French accent, man</b>Longer cut, 14 seconds. Rush answers and Finn agrees.</figcaption>
+    </figure>
+  </div>
+
+  <h2>3. Other takes, sound only</h2>
+  <div class="clips">
+    <div class="clip">Finn, the song words, deep French voice<audio controls preload="none" src="audio/song-words-french-deep.mp3"></audio></div>
+    <div class="clip">Finn, the song words, Russian accent, man<audio controls preload="none" src="audio/song-words-russian-man.mp3"></audio></div>
+    <div class="clip">Finn, the song words, the French voice used in the video<audio controls preload="none" src="audio/song-words-french-in-video.mp3"></audio></div>
+    <div class="clip">Rush, a second New York voice<audio controls preload="none" src="audio/rush-other-new-yorker.mp3"></audio></div>
+    <div class="clip">Rush, the New York voice used in the video<audio controls preload="none" src="audio/rush-new-yorker-in-video.mp3"></audio></div>
+  </div>
+</main>
+</body>
+</html>
