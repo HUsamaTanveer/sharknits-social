@@ -1,0 +1,43 @@
+{
+ "id": "K25",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A magnifying glass over blue cap cloth. The small sewn letters are only knots of white thread. On the next pictures a pencil shows how high a letter should be: a quarter of an inch."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K25/7.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment PRINT and we'll send you the placement card. 13 spots, the cap too. Free.\n\nOn the screen your logo has a small line under it: EST. 2026, Boise, Idaho. On the cap it is a row of knots.\n\nTwo numbers to start with, from the guide of a big US printer:\nLetters: at least ¼ inch high. A pencil is ¼ inch from flat side to flat side.\nLines: at least 0.05 inch. That is a dime on its edge.\n\nSo print your logo on paper at real size and put a pencil next to the smallest word. If the word is smaller, it will not sew.\n\nTwo fixes:\n1. Cut words. The year and the city can go on the label inside.\n2. Print the small part. Ink can do it.\n\nOn a soft hoodie go up to 0.3 inch, because the thread sinks into the fleece. On a firm cap a good shop can sew capital letters down to about 0.18. Ask for a test stitch and a photo next to a ruler.\n\nDid your pencil win?\n\n#embroidery #customhats #logodesign #clothingbrand #streetwearbrand"
+ },
+ "place": "Boise, Idaho",
+ "word": "PRINT",
+ "reply": "Here's the placement card: files.sharknits.com/free/print. Print it at 100 percent and check the ruler first."
+}

@@ -1,0 +1,44 @@
+{
+ "id": "K10",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A bank card lies on the left chest of a white T-shirt, just where the logo goes. The next pictures use a dollar bill, a quarter and a sheet of paper as a ruler."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K10/7.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment PRINT and we'll send you the placement card with 13 spots. Free.\n\nYou are at the print shop. They ask how big and where. You have no ruler. You have a wallet.\n\nBank card: 3⅜ x 2⅛ inches. That is about a left chest logo (3½ x 2 inches).\nOne dollar bill: 6⅛ inches long. That is how far down a back print starts on a hoodie, so the hood does not cover it.\nQuarter: almost 1 inch. That is the gap between a sleeve print and the edge of the sleeve.\nPrinter paper: 11 inches long. Sideways, that is a full front print.\n\nThis is for S to XL. Kids and 2XL need other sizes, and other countries have other money. A real ruler still wins before you pay.\n\nSave this for the day you stand at the counter.\n\n#tshirtdesign #screenprinting #printplacement #clothingbrand #smallbusiness",
+  "location_id": "108363292521622"
+ },
+ "place": "Oakland, California",
+ "word": "PRINT",
+ "reply": "Here's the placement card: files.sharknits.com/free/print. Print it at 100 percent and check the ruler first."
+}

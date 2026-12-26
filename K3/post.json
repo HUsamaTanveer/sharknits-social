@@ -1,0 +1,44 @@
+{
+ "id": "K3",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A yellow measuring tape hangs over a steel rail on a blue wall. The number 3 has a red circle around it."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K3/7.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment FACTORY and we'll send you the four questions, ready to send. Free.\n\nWe are a factory. These are the four we would ask another one:\n1. Can I see the sewing room? Ten minutes on a video call.\n2. What is in this price? Fabric, print, labels, bags, shipping, duty.\n3. What if it is late or wrong? In writing.\n4. Whose name is on the account? The same one as on the invoice.\n\nOne rule under all four: hold a sample in your hands before you pay for the full order.\n\nFour good answers are a good sign, not a promise. Keep the first order small anyway.\n\nSend this to the friend who is about to pay a deposit.\n\n#clothingmanufacturer #clothingbrand #streetwearbrand #smallbusiness #firstdrop",
+  "location_id": "105540216147364"
+ },
+ "place": "Phoenix, Arizona",
+ "word": "FACTORY",
+ "reply": "Here are the four questions: files.sharknits.com/free/factory."
+}

@@ -1,0 +1,52 @@
+{
+ "id": "K16",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "Two brown hangtags hang side by side. The front has only a logo on it, the back is empty. On the next pictures the size, the price and one sentence land on the tag."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/8.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K16/9.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment LABEL and we'll send you the label card, with what has to be on the label inside. Free.\n\nMost first hangtags are a logo on nice paper. Then the buyer turns it around and finds nothing.\n\nWhat we would put on it:\nSize: 2 x 3½ inches, like a US business card.\nThe size of the garment, big.\nThe price, or a clean spot for a sticker.\nWhat it is: Night Line Hoodie, 400 GSM. (GSM is grams per square meter, how heavy the fabric is.)\nOne true sentence.\n\nBe careful with one word. If you write \"cotton\" and there is another fiber in it, name them all, or add: See label for the product's full fiber content. That is in the US rules, 16 CFR 303.17. Check the official page before you print.\n\nA hangtag is not a must, and it does not replace the label. People cut it off.\n\nSeven Stops, who make the Night Line Hoodie, are made up.\n\nWhat was on the last tag you did not throw away?\n\n#hangtag #clothinglabels #clothingbrand #packagingdesign #streetwearbrand",
+  "location_id": "273357722536236"
+ },
+ "place": "Savannah, Georgia",
+ "word": "LABEL",
+ "reply": "Here's the label page: files.sharknits.com/free/label. The official source is on it too."
+}

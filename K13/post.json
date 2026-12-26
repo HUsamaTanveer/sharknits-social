@@ -1,0 +1,48 @@
+{
+ "id": "K13",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "Five words cut out of paper lie under a sewing machine with a bent needle: big, heavy, boxy, soft and red. On the next pictures every word turns into a number."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K13/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment TECHPACK and we’ll send you one finished page of a tech pack, the file a factory works from. Free.\n\n\"I want a big print on a heavy, boxy, soft hoodie in red.\" Every word sounds clear. Ask five people to draw it and you get five hoodies.\n\nWhat to write instead:\nBig: 11 inches wide, 3 inches under the collar.\nHeavy: 400 GSM. That is grams per square meter, about 12 ounces per square yard.\nBoxy: size M, chest 23½ inches, length 26 inches.\nSoft: brushed inside, or loops inside.\nRed: a color number. No number? Mail a piece of cloth and write \"match this\".\n\nA word can't be wrong, so you can't complain about it later. A number can.\n\nThe numbers here are examples. In a first hello, words are fine. Before anybody cuts, they have to become numbers.\n\nWhich word is in your last message?\n\n#techpack #clothingmanufacturer #clothingbrand #streetwearbrand #hoodie",
+  "location_id": "106003956105810"
+ },
+ "place": "Boston, Massachusetts",
+ "word": "TECHPACK",
+ "reply": "Here's a finished tech pack page: files.sharknits.com/free/techpack. Read it once, then fill in yours."
+}

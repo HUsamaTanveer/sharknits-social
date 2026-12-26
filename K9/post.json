@@ -1,0 +1,52 @@
+{
+ "id": "K9",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A boxy T-shirt lies flat with four measuring tapes across it. The next pictures show chest, length, shoulders and sleeve for the sizes XS to 3XL."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/8.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K9/9.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment SIZE and we'll send you the page that shows where the tape goes. Free.\n\nSeven sizes, four numbers each. Take them, change them, send them to your factory. All in inches, laid flat.\n\nChest: 20½, 22, 23½, 25, 26½, 28½, 30½\nLength: 24½, 25¼, 26, 26¾, 27½, 28¼, 29\nShoulders: 19½, 20¾, 22, 23¼, 24½, 26, 27½\nSleeve: 8¼, 8½, 8¾, 9, 9¼, 9½, 9¾\n\nThat is XS to 3XL, from left to right.\n\nNext to every number, write how far it may be off. ½ inch for the chest, the length and the shoulders, ¼ inch for the sleeve. Without that line nobody can say a tee is wrong.\n\nIt is our starting point, not a standard. Make one sample and wear it before you make a hundred.\n\nSave this. You will need it on the day you fill in the file.\n\n#boxytee #sizechart #techpack #clothingbrand #streetwearbrand",
+  "location_id": "110714572282163"
+ },
+ "place": "San Diego, California",
+ "word": "SIZE",
+ "reply": "Here's the page: files.sharknits.com/free/size. Measure one shirt you love first."
+}

@@ -1,0 +1,48 @@
+{
+ "id": "K15",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A tiger print on a black T-shirt. One half is new, the other half is cracked like an old band tee. The next pictures show the four steps."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K15/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment TIGER and we'll send you a tiger to practice on. Cut out, in black and in white. Free.\n\nAn old print is not gray. It has holes, and the shirt shows through. You can make those holes in four steps.\n\nWe use Photopea. It is free and runs in the browser. In Photoshop the steps are the same:\n1. Open your art and paste a texture on top. Black cracks on nothing.\n2. Hold Ctrl (Mac: Cmd) and click the small picture of the texture in the Layers panel.\n3. Hide the texture. Click your art.\n4. Hold Alt (Mac: Option) and click the mask button.\n\nToo strong? Take a lighter texture. Don't lower the opacity, because half-clear dots print badly. Keep the texture at full size if you can.\n\nA tiny chest logo gets hard to read. Leave that one clean.\n\nThree of our textures are in the free Starter Set on the same site. That one asks for your email.\n\n#vintagetee #tshirtdesign #screenprinting #streetwearbrand #graphictee",
+  "location_id": "283507751922"
+ },
+ "place": "Tucson, Arizona",
+ "word": "TIGER",
+ "reply": "He's yours: files.sharknits.com/free/tiger. Send us a photo if you print him."
+}

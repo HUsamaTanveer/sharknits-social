@@ -1,0 +1,44 @@
+{
+ "id": "K2",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "The inside of a green T-shirt hangs from a steel rail. The label at the neck has four lines. Line one says 100% cotton. Lines two, three and four are empty."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K2/7.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment LABEL and we'll send you the label card. It's free, with a label drawn at real size.\n\nA T-shirt sold in the US needs four things on its label:\n1. What it is made of, with the percent. Biggest first.\n2. The country where it was made. In the middle of the neck, on the front of the label.\n3. Who is behind it. Your company name, or an RN. That is a free number from the FTC, the US Federal Trade Commission.\n4. How to wash it.\n\nOne label or two, printed or sewn, both are fine. Only the country has to sit in the neck.\n\nThis is for adult T-shirts. Kids clothes have extra rules. Hats, shoes and gloves follow other rules. The easy official guide is \"Threading Your Way\" on ftc.gov. The numbers on the pictures are from the CFR, the book of US rules. Read it before you print 500 labels.\n\nGo look. How many does yours have?\n\n#clothingbrand #clothinglabels #tshirtbusiness #streetwearbrand #smallbusiness",
+  "location_id": "101881036520836"
+ },
+ "place": "Philadelphia, Pennsylvania",
+ "word": "LABEL",
+ "reply": "Here's the label page: files.sharknits.com/free/label. The official source is on it too."
+}

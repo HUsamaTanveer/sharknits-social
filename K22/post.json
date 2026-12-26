@@ -1,0 +1,47 @@
+{
+ "id": "K22",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A rail with hoodies. The hangers for M and L are empty, eight XL are left. A stopwatch stops at the moment when M sells out. Then a new hill of stacks appears."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K22/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment SPLIT and we'll send you the split for your first order: 25, 50, 100 or 300 pieces. Free.\n\nThe first drop is gone and you want to make more. Most people look at the final list and order the same again. That list is wrong.\n\nAn example, made up by us. 100 hoodies, after one week 84 are sold:\nS 7, M 25, L 30, XL 17, double XL 5.\n\nBut M was gone first. After that nobody could buy an M. So stop the clock at that minute. Until then it was:\nS 5, M 25, L 24, XL 11, double XL 3.\n\nThat is what people wanted. Take away what still hangs on the rail and the next 100 look like this:\nS 5, M 43, L 41, XL 11, double XL 0.\n\nMore M than most people would dare. So on launch day, take a photo of all the numbers the minute the first size is gone.\n\nIf nothing sold out, use what you sold.\n\nWhich size always goes first at your shop?\n\n#clothingbrand #restock #smallbusiness #streetwearbrand #firstdrop"
+ },
+ "place": "Des Moines, Iowa",
+ "word": "SPLIT",
+ "reply": "Here's the split for 25, 50, 100 and 300: files.sharknits.com/free/split. What are you making?"
+}

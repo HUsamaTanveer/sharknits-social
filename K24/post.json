@@ -1,0 +1,47 @@
+{
+ "id": "K24",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A green chalkboard. 20 dollars are crossed out, next to it stands 40. A hand with a sponge wipes away half of the 40 chalk coins. The next pictures show how to work out 60 percent."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K24/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment PROFIT and we'll send you the small calculator. Free.\n\nYou pay $20 and sell for $40. Did you make 100% or 50%? Both. People mix up two words.\n\nMarkup is what you add to your cost: $20 on $20 is 100%.\nMargin is what you keep of the price: $20 of $40 is 50%.\n\nWhen somebody says \"you need 60%\", they mostly mean margin. The way to get there is one division. Take your cost and divide it by the part you give away:\nKeep 50%: $20 divided by 0.5 is $40.\nKeep 60%: $20 divided by 0.4 is $50.\nKeep 70%: $20 divided by 0.3 is $66.67.\n\nThe $20 has to be everything: factory, print, bag, shipping, card fee. If the postage is missing, the whole sum is wrong.\n\nThese are examples, not advice on your price. A shop that buys from you often wants to pay half, so leave room for that.\n\nWhat do you keep of every $10?\n\n#pricing #profitmargin #smallbusiness #clothingbrand #streetwearbrand"
+ },
+ "place": "Newark, New Jersey",
+ "word": "PROFIT",
+ "reply": "Here's the calculator: files.sharknits.com/free/profit. Yellow cells are yours, the rest works by itself."
+}

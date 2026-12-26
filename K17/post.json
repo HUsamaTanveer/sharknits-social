@@ -1,0 +1,48 @@
+{
+ "id": "K17",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "Seven T-shirts from XS to 3XL lie inside each other like Russian dolls. The gaps are one and a half inches wide, the last two are 2 inches."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K17/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment SIZE and we'll send you the page that shows where the tape goes. Free.\n\nYou have one perfect size M. The factory asks: and the others? This is called grading, how much every line grows from one size to the next.\n\nOur regular tee, laid flat:\nChest: 1½ inches per size, 2 inches from 2XL on.\nLength: 1 inch.\nShoulders: ¾ inch.\nSleeve: ½ inch.\nNeck: ¼ inch.\n\nSo S is 19 across, M 20½, L 22, XL 23½, 2XL 25½, 3XL 27½.\n\nIf you just pull the drawing of an M bigger until it is a 3XL, the collar grows too fast. It gets 9⅜ inches wide. It should be 8.\n\nThere is no law here. Some blank tees grow by 2 inches from M to L. Pick your steps, write them down and keep them for every drop, so your L stays your L.\n\nWhich size do you wear, and is it the same in every brand?\n\n#sizechart #grading #techpack #clothingbrand #patternmaking",
+  "location_id": "704791096561834"
+ },
+ "place": "Indianapolis, Indiana",
+ "word": "SIZE",
+ "reply": "Here's the page: files.sharknits.com/free/size. Measure one shirt you love first."
+}

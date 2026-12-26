@@ -1,0 +1,48 @@
+{
+ "id": "K6",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A blue shirt pattern hangs from a steel rail. The left half has clean curves with small yellow points. The right half is made of big square dots."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K6/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment FLATS and we'll send you a hoodie and a tee, drawn front and back. SVG, PNG and PDF. Free.\n\nWhat we do with each file:\nSVG or .AI: we cut from it. Lines, no dots. (.AI is the file that Illustrator saves.)\nPNG: we print it. 300 dots for every inch, so an 11 inch print is 3,300 dots wide.\nPDF: we read it. The tech pack goes in here.\nXLSX: we count it. Sizes, colors, pieces.\n\nYes, a screenshot is often a PNG too. It just doesn't have enough dots. And a photo saved as SVG is still a photo. Zoom in as far as you can. If you see squares, look for the file it came from.\n\nYour printer may want something else, so ask first.\n\nSave this for the day you send your files.\n\n#techpack #tshirtdesign #clothingbrand #screenprinting #clothingmanufacturer",
+  "location_id": "110843418940484"
+ },
+ "place": "Seattle, Washington",
+ "word": "FLATS",
+ "reply": "Here's the hoodie and the tee: files.sharknits.com/free/flats."
+}

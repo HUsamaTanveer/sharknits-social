@@ -1,0 +1,47 @@
+{
+ "id": "K20",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A size page with five mistakes in it and a big pencil. On the next pictures the pencil circles them one by one: XL is shorter than L, chest 40, thick collar, 100 pieces and ASAP. Then comes the same page, fixed."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K20/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment TECHPACK and we’ll send you one finished page of a tech pack, without mistakes. A tech pack is the file a factory works from. Free.\n\nOne page, five mistakes. Stop at the first picture and look for one minute.\n\n1. XL is shorter than L.\n2. Chest 40. The body or the shirt? Flat or around?\n3. Collar: thick. We need a number, like ⅞ inch.\n4. 100 pieces, but no word about the sizes.\n5. ASAP is not a date.\n\nWe made this page up. The mistakes are real ones. None of them is stupid, and every one costs time, because each one is an email and a wait.\n\nTry the stranger test before you send yours. Give it to a friend who knows nothing about it and ask: how wide is the chest on size M? How many pieces in size L? If your friend finds the answers, so will the factory.\n\nYou don't need a perfect file to say hello. You need it before somebody cuts.\n\nHow many did you find without swiping?\n\n#techpack #clothingbrand #clothingmanufacturer #sizechart #streetwearbrand"
+ },
+ "place": "Cincinnati, Ohio",
+ "word": "TECHPACK",
+ "reply": "Here's a finished tech pack page: files.sharknits.com/free/techpack. Read it once, then fill in yours."
+}

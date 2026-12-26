@@ -1,0 +1,48 @@
+{
+ "id": "K11",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "Five long paper bills hang in front of a closed shop door. The last picture shows the total: 8,697 dollars and 60 cents out, nothing in."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K11/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment PROFIT and we'll send you the small calculator. It's free.\n\nMost people plan one bill: the factory. There are five, and all of them come before the first sale.\n\nAn example, made up by us. Three styles, 310 pieces:\n1. Samples and print setup, $610\n2. Half to the factory, $2,788\n3. The other half, $2,788\n4. Shipping and duty, $1,911.60\n5. Photos, shop and gifts, $600\n\nTogether $8,697.60. The money is back when about 197 of the 310 pieces are sold.\n\nYour numbers will be smaller or bigger. The five lines stay the same, also for 25 tees. Write them down before you announce a date.\n\nWith pre-orders your buyers pay first. That helps, and then you owe them a ship date.\n\nWhich of the five was not on your list?\n\n#clothingbrand #startupcosts #smallbusiness #streetwearbrand #firstdrop",
+  "location_id": "379017855445689"
+ },
+ "place": "Las Vegas, Nevada",
+ "word": "PROFIT",
+ "reply": "Here's the calculator: files.sharknits.com/free/profit. Yellow cells are yours, the rest works by itself."
+}

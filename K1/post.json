@@ -1,0 +1,47 @@
+{
+ "id": "K1",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "Three message cards hang from a steel rail. Two short ones say hey and how much for a hoodie. The big white one is from Dana. Five parts of it are marked in yellow: brand, place, product, pieces, colors."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K1/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment MESSAGE and we'll send you the whole text. Free.\n\n\"hey\" gets a \"hey\" back. \"how much for a hoodie?\" gets a guess, because a light one, a heavy one and one with a zip are three different prices.\n\nWhat we need before we can say yes or no:\n1. Your brand\n2. Your city\n3. The product\n4. About how many pieces\n5. How many colors\n\nA rough number is fine. Drawings and sizes come later.\n\nThe text works with any factory, not only ours. Dana and Slow Ferry are made up, to show how it looks filled in.\n\nWhat did your first message say?\n\n#clothingbrand #clothingmanufacturer #streetwearbrand #smallbusiness #techpack"
+ },
+ "place": "Portland, Maine",
+ "word": "MESSAGE",
+ "reply": "Here's the message: files.sharknits.com/free/message. Fill the blanks and send it to any factory."
+}

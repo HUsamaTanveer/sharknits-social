@@ -1,0 +1,48 @@
+{
+ "id": "K4",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "An old print of a pink flamingo, cut out like a sticker, hangs from a steel rail. A yellow tag on its tail says 1838, already free."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K4/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment TIGER and we'll send you one old tiger, cut out and ready to print. Free, and the proof is in the folder.\n\nOn January 1, 2027, works published in 1931 become public domain in the US. Print them, change them, sell them. Nobody to ask, nothing to pay.\n\nThree traps:\n1. Famous faces. A character or a logo can still be a trademark, even when the old drawing is free.\n2. Other countries. Many count from the year the artist died.\n3. The new version. Somebody's new drawing or photo of an old picture can have its own rights. Use the old one.\n\nSound recordings follow other rules. The years are on copyright.gov, in Circular 15a.\n\nFor every picture we keep the title, the maker, the year and the link to the museum page.\n\nThe flamingo is from 1838, so he never had to wait. Robert Havell after John James Audubon, National Gallery of Art.\n\n#publicdomain #vintageart #tshirtdesign #screenprinting #clothingbrand",
+  "location_id": "110184922344060"
+ },
+ "place": "Washington, D.C.",
+ "word": "TIGER",
+ "reply": "He's yours: files.sharknits.com/free/tiger. Send us a photo if you print him."
+}

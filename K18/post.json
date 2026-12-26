@@ -1,0 +1,47 @@
+{
+ "id": "K18",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A giant thumb rubs over a print on an orange T-shirt. The next pictures show five kinds of print, cut open from the side: soft, film, thick ink, foam and thread."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K18/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment PRINT and we'll send you the placement card. How big and where, for 13 spots. Free.\n\nClose your eyes and rub your thumb over the print on your shirt.\n\nSoft, no edge: DTG, direct to garment. The ink went into the fabric.\nA thin skin with an edge: DTF, direct to film. It was printed on a film, then pressed on with heat.\nA thick layer: screen print. Pushed through a mesh.\nHigh like foam: puff. The ink gets about twice as high when it gets hot.\nThread: embroidery. Turn it inside out and look.\n\nWhich one to order? One big US printer says screen print pays from about 24 pieces and with few colors. For a few pieces, or more than 6 colors, digital is the easier choice.\n\nIt is a first guess, not proof. Some screen inks are very soft.\n\nWhat did your thumb say?\n\n#screenprinting #dtfprinting #dtgprinting #clothingbrand #tshirtprinting"
+ },
+ "place": "Pittsburgh, Pennsylvania",
+ "word": "PRINT",
+ "reply": "Here's the placement card: files.sharknits.com/free/print. Print it at 100 percent and check the ruler first."
+}

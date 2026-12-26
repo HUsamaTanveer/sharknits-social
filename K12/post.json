@@ -1,0 +1,51 @@
+{
+ "id": "K12",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A box with a new hoodie is open. A hand stops a stamp that says yes. The next pictures show six checks: measure, pull, stretch, read, wash and zip."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/8.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K12/9.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment FACTORY and we'll send you four questions to ask before you pay for the full order. Free.\n\nThe box is open, it looks great, and your thumb is already typing \"perfect, go ahead\". Give it one evening first.\n\n1. Lay it flat and measure. More than ½ inch off on the chest is worth a message.\n2. Pull every seam. It has to stay straight and closed.\n3. Stretch the print a little. No cracks.\n4. Read every word out loud. Print, neck label, care label, tag.\n5. Wash it, dry it, measure again. Do it the way your customer will.\n6. Work the zipper ten times.\n\nThen say yes in writing and put that sample in a bag. It is your proof. When the big box comes, you hold both next to each other.\n\nIf you buy blanks from a shelf, nobody will change them for you. Then the list only answers one question: take it or leave it.\n\nSend this to the friend who is waiting for a box.\n\n#clothingbrand #sampling #clothingmanufacturer #qualitycontrol #streetwearbrand"
+ },
+ "place": "Baltimore, Maryland",
+ "word": "FACTORY",
+ "reply": "Here are the four questions: files.sharknits.com/free/factory."
+}

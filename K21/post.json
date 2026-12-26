@@ -1,0 +1,48 @@
+{
+ "id": "K21",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A T-shirt with the tag unisex hangs on a smaller body and the shoulder seams sit on the arms. A women's T-shirt lies on top and is almost 3 inches narrower."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K21/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment SIZE and we'll send you the page that shows where the tape goes. Free.\n\nYou write unisex, half of your buyers are women, and some of the tees come back. This can be why.\n\nA unisex tee is sized with men's measurements. Our regular tee in S next to our women's fitted tee in M:\n\nShoulders: 17½ inches, 14¾ inches\nChest: 19, 17½\nLength: 27½, 25¼\nSleeve: 7¾, 6\n\nThree ways out:\n1. Tell women which size to take, and show the numbers. In our chart the chest of a women's M is a unisex XS.\n2. Add a women's cut for the style that sells best.\n3. Call it oversized and show it on a woman, with her height and size under the photo.\n\nSome women like the big fit and buy it on purpose. They just want to know before the box arrives.\n\nThese are our own starting numbers. Your blank has its own, look at the spec sheet.\n\nDo you buy unisex? Your normal size or a smaller one?\n\n#unisex #sizechart #womensfashion #clothingbrand #streetwearbrand",
+  "location_id": "170187086433484"
+ },
+ "place": "Richmond, Virginia",
+ "word": "SIZE",
+ "reply": "Here's the page: files.sharknits.com/free/size. Measure one shirt you love first."
+}

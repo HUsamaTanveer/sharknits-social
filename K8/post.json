@@ -1,0 +1,48 @@
+{
+ "id": "K8",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A blue hoodie with five tags on it: hood, cuffs, cord, pocket and print. On the first picture everything is wrong, on the last one everything is fixed."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K8/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Comment FLATS and we'll send you a hoodie and a tee, drawn front and back at real size. Free.\n\nA cheap looking hoodie is rarely one big mistake. It is five small ones. These are the numbers we start with for size M:\n\nHood: two layers, 13½ inches high, 10 wide.\nCuffs: rib 2½ inches high, folded double.\nCord: flat cotton, ¼ inch wide, metal tips.\nPocket: a bar tack at all 4 points. That is a short, tight row of stitches.\nPrint: 11 wide, 9 high, 2 inches under the neck seam, so it stays off the pocket.\n\nThey are starting points, not laws. A thin summer hoodie can have one layer and a round cord. Just write it down. When a line is missing, somebody at the factory picks for you.\n\nWhich of the five do you look at first?\n\n#hoodie #clothingbrand #hoodiebusiness #streetwearbrand #techpack",
+  "location_id": "115590505119035"
+ },
+ "place": "Denver, Colorado",
+ "word": "FLATS",
+ "reply": "Here's the hoodie and the tee: files.sharknits.com/free/flats."
+}

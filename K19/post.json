@@ -1,0 +1,48 @@
+{
+ "id": "K19",
+ "kind": "carousel",
+ "children": [
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/1.jpg",
+   "is_carousel_item": true,
+   "alt_text": "A calendar page says: ships by, then comes an empty line and a very big 30. On the next pictures eight weeks get counted, and at the end the line says: ships by April 30."
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/2.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/3.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/4.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/5.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/6.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/7.jpg",
+   "is_carousel_item": true
+  },
+  {
+   "image_url": "https://raw.githubusercontent.com/HUsamaTanveer/sharknits-social/factory-files/K19/8.jpg",
+   "is_carousel_item": true
+  }
+ ],
+ "parent": {
+  "media_type": "CAROUSEL",
+  "children": "CHILD_IDS",
+  "caption": "Send this to the friend who opens pre-orders this week.\n\nSelling before you make it is a good way to start. You only make what people paid for. One line decides if it goes well: the ship date.\n\nIn the US there is a rule for orders by internet, mail and phone. If the page has no date, you have 30 days to ship. The 30 days start with each order. Making 50 hoodies usually takes longer than that.\n\nSo count first. In our example the last order day is March 5. Eight weeks later, April 30, everything is at the door and packed. That is the date on the page. We added spare days before we wrote it.\n\nIf you are late, write before people ask. Give them a new date and offer the money back.\n\nWhat if only eight people order? Decide that before you start and write it down too: we make it when 25 are sold, if not, everybody gets the money back.\n\nThis is the short version. The full guide is on ftc.gov, look for \"Mail, Internet, or Telephone Order Merchandise Rule\". Read it before you open the shop.\n\nHow long did you wait for your last pre-order?\n\n#preorder #clothingbrand #firstdrop #smallbusiness #streetwearbrand",
+  "location_id": "103879976317396"
+ },
+ "place": "Raleigh, North Carolina",
+ "word": "",
+ "reply": ""
+}
